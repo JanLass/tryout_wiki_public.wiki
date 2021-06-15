@@ -1,4 +1,4 @@
-# Futter
+# Das geht was
 
 ![wirsing](https://github.com/JanLass/tryout_wiki_public/blob/main/wirsing.jpg)
 
