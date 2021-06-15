@@ -5,7 +5,7 @@ Welcome to the tryout_wiki_public wiki!
 Aspekte, um knackig und ansehnlich zu werden und zu bleiben:
 
 * [Futter](https://github.com/JanLass/tryout_wiki_public/wiki/futter)
-* Bewegung
-* Entspannung
+* [Bewegung](https://github.com/JanLass/tryout_wiki_public/wiki/bewegung) 
+* [Entspannung](https://github.com/JanLass/tryout_wiki_public/wiki/entspannung)
 
 
